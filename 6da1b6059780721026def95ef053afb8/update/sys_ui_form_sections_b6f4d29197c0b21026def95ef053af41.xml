@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="b6f4d29197c0b21026def95ef053af41" sys_domain="global" table="atf_input_variable_callable" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>lukesh.basnet@snc</sys_created_by>
+            <sys_created_on>2025-09-17 01:04:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0ff45a9197c0b21026def95ef053affd</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="atf_input_variable_callable" name="atf_input_variable_callable" sys_domain="global" view="Default view">b6f4d29197c0b21026def95ef053af41</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="atf_input_variable_callable" sys_domain="global" view="Default view">4bf45a9197c0b21026def95ef053aff3</sys_ui_section>
+            <sys_updated_by>lukesh.basnet@snc</sys_updated_by>
+            <sys_updated_on>2025-09-17 01:04:28</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>lukesh.basnet@snc</sys_created_by>
+            <sys_created_on>2025-09-17 01:04:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>03f45a9197c0b21026def95ef053aff3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="atf_input_variable_callable" name="atf_input_variable_callable" sys_domain="global" view="Default view">b6f4d29197c0b21026def95ef053af41</sys_ui_form>
+            <sys_ui_section caption="Reference Specification" display_value="Reference Specification" name="atf_input_variable_callable" sys_domain="global" view="Default view">3ef4d29197c0b21026def95ef053af44</sys_ui_section>
+            <sys_updated_by>lukesh.basnet@snc</sys_updated_by>
+            <sys_updated_on>2025-09-17 01:04:27</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>lukesh.basnet@snc</sys_created_by>
+            <sys_created_on>2025-09-17 01:04:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>0bf49a9197c0b21026def95ef053af06</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="atf_input_variable_callable" name="atf_input_variable_callable" sys_domain="global" view="Default view">b6f4d29197c0b21026def95ef053af41</sys_ui_form>
+            <sys_ui_section caption="Choice List Specification" display_value="Choice List Specification" name="atf_input_variable_callable" sys_domain="global" view="Default view">87f49a9197c0b21026def95ef053af02</sys_ui_section>
+            <sys_updated_by>lukesh.basnet@snc</sys_updated_by>
+            <sys_updated_on>2025-09-17 01:04:28</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>lukesh.basnet@snc</sys_created_by>
+            <sys_created_on>2025-09-17 01:04:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>83f49a9197c0b21026def95ef053af02</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="atf_input_variable_callable" name="atf_input_variable_callable" sys_domain="global" view="Default view">b6f4d29197c0b21026def95ef053af41</sys_ui_form>
+            <sys_ui_section caption="Default Value" display_value="Default Value" name="atf_input_variable_callable" sys_domain="global" view="Default view">03f45a9197c0b21026def95ef053affe</sys_ui_section>
+            <sys_updated_by>lukesh.basnet@snc</sys_updated_by>
+            <sys_updated_on>2025-09-17 01:04:28</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>atf_input_variable_callable</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>lukesh.basnet@snc</sys_created_by>
+            <sys_created_on>2025-09-17 01:04:27</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b6f4d29197c0b21026def95ef053af41</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>atf_input_variable_callable</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="test-case1" source="x_snc_test_case1">6da1b6059780721026def95ef053afb8</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="test-case1">6da1b6059780721026def95ef053afb8</sys_scope>
+            <sys_update_name>sys_ui_form_sections_b6f4d29197c0b21026def95ef053af41</sys_update_name>
+            <sys_updated_by>lukesh.basnet@snc</sys_updated_by>
+            <sys_updated_on>2025-09-17 01:04:27</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>
